@@ -1,0 +1,49 @@
+{
+  "Empleados": [
+    {
+      "IdEmpleado": 1,
+      "strNombre": "Cristina Mejía",
+      "NumDocumento": 1023456789,
+      "StrDireccion": "Calle 50 #30-20",
+      "StrTelefono": "3004567890",
+      "StrEmail": "cristina@example.com",
+      "DtmIngreso": "2023-08-10"
+    },
+    {
+      "IdEmpleado": 2,
+      "strNombre": "Juan Pérez",
+      "NumDocumento": 9876543210,
+      "StrDireccion": "Carrera 45 #10-15",
+      "StrTelefono": "3019876543",
+      "StrEmail": "juanp@example.com",
+      "DtmIngreso": "2022-05-18"
+    },
+    {
+      "IdEmpleado": 3,
+      "strNombre": "Laura Sánchez",
+      "NumDocumento": 1034567891,
+      "StrDireccion": "Av. Colombia 45-60",
+      "StrTelefono": "3024567891",
+      "StrEmail": "lauras@example.com",
+      "DtmIngreso": "2021-11-03"
+    },
+    {
+      "IdEmpleado": 4,
+      "strNombre": "Carlos Ruiz",
+      "NumDocumento": 1002345678,
+      "StrDireccion": "Cl 70 # 45-10",
+      "StrTelefono": "3059876540",
+      "StrEmail": "carlosr@example.com",
+      "DtmIngreso": "2020-02-25"
+    },
+    {
+      "IdEmpleado": 5,
+      "strNombre": "Ana Gómez",
+      "NumDocumento": 1098765432,
+      "StrDireccion": "Cr 20 #15-90",
+      "StrTelefono": "3042233445",
+      "StrEmail": "anag@example.com",
+      "DtmIngreso": "2019-09-30"
+    }
+  ]
+}

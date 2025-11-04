@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Empleados>
+    <Empleado>
+        <IdEmpleado>1</IdEmpleado>
+        <strNombre>Cristina Mejía</strNombre>
+        <NumDocumento>1023456789</NumDocumento>
+        <StrDireccion>Calle 50 #30-20</StrDireccion>
+        <StrTelefono>3004567890</StrTelefono>
+        <StrEmail>cristina@example.com</StrEmail>
+        <DtmIngreso>2023-08-10</DtmIngreso>
+    </Empleado>
+    <Empleado>
+        <IdEmpleado>2</IdEmpleado>
+        <strNombre>Juan Pérez</strNombre>
+        <NumDocumento>9876543210</NumDocumento>
+        <StrDireccion>Carrera 45 #10-15</StrDireccion>
+        <StrTelefono>3019876543</StrTelefono>
+        <StrEmail>juanp@example.com</StrEmail>
+        <DtmIngreso>2022-05-18</DtmIngreso>
+    </Empleado>
+    <Empleado>
+        <IdEmpleado>3</IdEmpleado>
+        <strNombre>Laura Sánchez</strNombre>
+        <NumDocumento>1034567891</NumDocumento>
+        <StrDireccion>Av. Colombia 45-60</StrDireccion>
+        <StrTelefono>3024567891</StrTelefono>
+        <StrEmail>lauras@example.com</StrEmail>
+        <DtmIngreso>2021-11-03</DtmIngreso>
+    </Empleado>
+    <Empleado>
+        <IdEmpleado>4</IdEmpleado>
+        <strNombre>Carlos Ruiz</strNombre>
+        <NumDocumento>1002345678</NumDocumento>
+        <StrDireccion>Cl 70 # 45-10</StrDireccion>
+        <StrTelefono>3059876540</StrTelefono>
+        <StrEmail>carlosr@example.com</StrEmail>
+        <DtmIngreso>2020-02-25</DtmIngreso>
+    </Empleado>
+    <Empleado>
+        <IdEmpleado>5</IdEmpleado>
+        <strNombre>Ana Gómez</strNombre>
+        <NumDocumento>1098765432</NumDocumento>
+        <StrDireccion>Cr 20 #15-90</StrDireccion>
+        <StrTelefono>3042233445</StrTelefono>
+        <StrEmail>anag@example.com</StrEmail>
+        <DtmIngreso>2019-09-30</DtmIngreso>
+    </Empleado>
+</Empleados>
